@@ -33,7 +33,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm Aleksandar from Serbia 🇷🇸<br><br>💼 Working in IT at Vodovod Leskovac: systems and networks, GIS/SCADA and business software.<br>🎓 Currently getting my Master's degree.<br>📚 In my free time I like reading, 3D printing figures and painting them</p>
+<p data-importer="text" align="left">I'm Aleksandar from Serbia 🇷🇸<br><br>💼 Working in IT at Vodovod Leskovac: systems and networks, GIS/SCADA and business software.<br>🎓 Currently getting my Master's degree.<br>📚 In my free time I like reading, 3D printing figures and painting them.</p>
 
 ###
 
